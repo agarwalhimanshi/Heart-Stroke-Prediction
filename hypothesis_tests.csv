@@ -1,0 +1,16 @@
+Feature,Mean (No Stroke),Mean (Stroke),t-statistic,p-value,Significant
+gender,0.411,0.533,-5.719,0.0,YES
+age,48.768,54.146,-15.5768,0.0,YES
+prevalenthyp,0.276,0.505,-10.8598,0.0,YES
+diabp,82.161,86.981,-8.2513,0.0,YES
+sysbp,130.334,143.619,-12.0151,0.0,YES
+totchol,235.159,245.23,-4.9929,1e-06,YES
+glucose,80.43,88.154,-4.8577,1e-06,YES
+bmi,25.672,26.514,-4.4543,1e-05,YES
+diabetes,0.019,0.062,-4.3835,1.3e-05,YES
+bpmeds,0.023,0.064,-4.0778,5e-05,YES
+cigsperday,8.645,10.596,-3.5607,0.000391,YES
+education,1.002,0.852,3.4225,0.000649,YES
+prevalentstroke,0.004,0.017,-2.5286,0.011671,YES
+heartrate,75.762,76.528,-1.4692,0.142132,NO
+currentsmoker,0.49,0.517,-1.2663,0.205731,NO

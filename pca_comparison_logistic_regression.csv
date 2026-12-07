@@ -1,0 +1,5 @@
+Metric,Without PCA,With PCA
+Accuracy,0.671,0.671
+Precision,0.25,0.25
+Recall,0.5814,0.5814
+F1 Score,0.3497,0.3497
